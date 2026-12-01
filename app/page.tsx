@@ -9,16 +9,14 @@ export default function Home() {
 
       <main>
         <section className="hero page">
-          <p className="label">Computer Science & Engineering</p>
 
           <h1 className="hero__title">
-            I build things to understand{" "}
-            <em>how they work.</em>
+            Hey There! I'm <em>Prahad.</em>
           </h1>
           <p className="hero__description">
-            Software, systems, infrastructure — and whatever proves interesting
-            enough to build.
+            A Computer Science freshman and an avid aviation enthusiast.
           </p>
+        
         </section>
                 <section className="hero-links page">
           <a
@@ -73,21 +71,22 @@ export default function Home() {
 
             <div className="about__content">
               <p className="about__lead">
-                I’m a computer science student interested in understanding how things
-                work and figuring out what I can build with them.
+                I’m a computer science undergraduate based in Hyderabad, India.
               </p>
 
               <p>
-                I’m currently exploring the wider landscape of software engineering —
-                from systems and infrastructure to AI, robotics, and fintech. I’m less
-                interested in following a predefined path than in finding the problems
-                and disciplines that keep me curious.
+                Outside university, I enjoy programming,
+                working on personal projects, and learning
+                about aviation- which has been a longstanding personal
+                interest and remains an industry I’d love
+                to work in someday.
               </p>
 
               <p>
-                Aviation is still a big part of what interests me outside software.
-                For now, though, I’m deliberately exploring beyond it.
+                But, for now, I’m focused on learning, building,
+                and gaining practical experience.
               </p>
+
             </div>
           </div>
         </section>
@@ -97,10 +96,10 @@ export default function Home() {
 
             <div className="contact__content">
               <h2 className="contact__title">
-                Have something worth discussing?
+                Wanna chat?
               </h2>
 
-             <a href="/contact" className="contact__link">
+             <a href="mailto:cr.prahadeeshwar@proton.me" className="contact__link">
               Get in touch <ArrowUpRight
                       size={16}
                       strokeWidth={1.5}

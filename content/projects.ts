@@ -14,7 +14,7 @@ export const projects: Project[] = [
     number: "01",
     slug: "airframe",
     title: "Airframe",
-    description: "Flight logging & analysis",
+    description: "Flight logging",
     details:
       "A flight logging application built around structured flight data, analysis, and the practical constraints of using it over time.",
     stack: ["TypeScript", "React", "Supabase"],

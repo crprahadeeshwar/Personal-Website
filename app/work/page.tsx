@@ -13,7 +13,7 @@ export default function Work() {
           <p className="label">Work</p>
 
           <h1 className="work-hero__title">
-            A selection of things I’ve built, explored, and learned from.
+            A selection of things I’ve built and learned from.
           </h1>
         </section>
 

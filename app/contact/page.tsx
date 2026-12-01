@@ -14,12 +14,12 @@ export default function Contact() {
             <h1 className="contact-page__title">
               Have something
               <br />
-              worth discussing?
+              to chat about? Don't be shy!
             </h1>
 
             <p className="contact-page__description">
               I’m always interested in interesting problems, thoughtful
-              conversations, and things worth building.
+              conversations, things worth building, or a casual conversation- if that's your sorta thing.
             </p>
 
             <a

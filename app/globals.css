@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
+@import url('https://fonts.googleapis.com/css2?family=Neuton:ital,wght@0,300;0,400;0,700;0,800;1,400&display=swap');
 :root {
   /* Surfaces */
   --color-paper: #f7f5f0;
   --color-white: #ffffff;
 
+
   /* Typography */
-  --font-sans: var(--font-geist), sans-serif;
-  --font-serif: "Instrument Serif", serif;
+  --font-sans: "Neuton", Georgia, serif;
+  --font-serif: "Neuton", Georgia, serif;
   --color-ink: #171512;
   --color-muted: #625e57;
   --color-faint: #9a958c;
@@ -26,6 +28,18 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+html,
+body {
+  font-family: var(--font-sans);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
 * {
   box-sizing: border-box;
 }

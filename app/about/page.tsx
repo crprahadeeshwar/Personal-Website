@@ -10,35 +10,33 @@ export default function About() {
           <p className="label">About</p>
 
           <h1 className="about-hero__title">
-            I’m interested in understanding how things work —
-            <em> and finding out what I can build with them.</em>
+            A computer science student with a longstanding
+            interest in <em>aviation.</em>
           </h1>
         </section>
 
         <section className="about-detail page">
           <div className="about-detail__grid">
             <div className="about-detail__label">
-              <p className="label">01 / Current</p>
+              <p className="label">01 / Currently</p>
             </div>
 
             <div className="about-detail__content">
               <p className="about-detail__lead">
-                I’m a computer science student exploring the wider
-                landscape of software engineering.
+                I’m a first-year undergraduate studying
+                computer science in Hyderabad, India.
               </p>
 
               <p>
-                Right now, that means following curiosity rather than a
-                predefined specialization — systems, infrastructure, AI,
-                robotics, fintech, and whatever else proves interesting
-                enough to build.
+                Most of my time goes into university,
+                learning to program, and working on
+                personal projects.
               </p>
 
               <p>
-                I learn mostly by making things. Some projects are
-                deliberately small experiments; others become deeper
-                exercises in understanding how software behaves beyond
-                the interface.
+                This website is a place to keep track of
+                what I’ve worked on and share a little
+                about myself along the way.
               </p>
             </div>
           </div>
@@ -47,25 +45,24 @@ export default function About() {
         <section className="about-detail about-detail--border page">
           <div className="about-detail__grid">
             <div className="about-detail__label">
-              <p className="label">02 / Approach</p>
+              <p className="label">02 / Projects</p>
             </div>
 
             <div className="about-detail__content">
               <p className="about-detail__lead">
-                I’m more interested in questions than checklists.
+                I enjoy working on personal projects
+                outside university.
               </p>
 
               <p>
-                What happens when the system gets bigger? Where should
-                the boundary live? What breaks when assumptions change?
-                What makes something reliable rather than merely
-                functional?
+                So far, I’ve worked on a few web
+                applications, aviation-related programs,
+                and this website itself.
               </p>
 
               <p>
-                I’m still early enough that I don’t know which of those
-                questions will matter most to me. That’s part of the
-                point.
+                You can find some of my work here,
+                along with the source code on GitHub.
               </p>
             </div>
           </div>
@@ -74,23 +71,25 @@ export default function About() {
         <section className="about-detail about-detail--border page">
           <div className="about-detail__grid">
             <div className="about-detail__label">
-              <p className="label">03 / Outside Software</p>
+              <p className="label">03 / Aviation</p>
             </div>
 
             <div className="about-detail__content">
               <p className="about-detail__lead">
-                Some interests don't need to become projects.
+                I’ve been fascinated by aircraft for
+                as long as I can remember.
               </p>
 
               <p>
-                Aviation has been a constant interest of mine for a long
-                time. I’m fascinated by the machines, the operations, and
-                the world around them.
+                I’m particularly interested in commercial
+                and general aviation, aircraft operations,
+                and flying itself.
               </p>
 
               <p>
-                It’s something I’m happy to keep as an interest in its own
-                right while I explore where software takes me.
+                I’d love to learn to fly someday.
+                Until then, I’m quite happy spending
+                too much time reading about airplanes.
               </p>
             </div>
           </div>
@@ -98,9 +97,7 @@ export default function About() {
 
         <section className="about-closing page">
           <p className="about-closing__text">
-            Still exploring.
-            <br />
-            Still building.
+            Thanks for stopping by.
           </p>
         </section>
       </main>
